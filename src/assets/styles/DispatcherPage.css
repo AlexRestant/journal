@@ -1,0 +1,55 @@
+.dispatcher-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.dispatcher-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #003399;
+}
+
+.dispatcher-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dispatcher-form label {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.dispatcher-form input,
+.dispatcher-form select,
+.dispatcher-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.dispatcher-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.dispatcher-form button {
+  padding: 12px;
+  background: #ffd200;
+  border: none;
+  border-radius: 6px;
+  color: #003399;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dispatcher-form button:hover {
+  background: #f0c400;
+}

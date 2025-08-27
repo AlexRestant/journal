@@ -1,0 +1,65 @@
+/* ==== GLOBAL STYLES ==== */
+:root {
+  --belaz-blue: #003399;
+  --belaz-blue-dark: #001f66;
+  --belaz-yellow: #ffd200;
+  --gray-bg: #f4f6fa;
+  --text-main: #222;
+  --text-muted: #666;
+  --radius: 12px;
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  --transition: all 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background: var(--gray-bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+select,
+input {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  background: var(--belaz-blue);
+  color: white;
+  transition: var(--transition);
+}
+button:hover {
+  background: var(--belaz-blue-dark);
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
